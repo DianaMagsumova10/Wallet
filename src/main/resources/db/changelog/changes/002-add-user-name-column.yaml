@@ -1,0 +1,11 @@
+databaseChangeLog:
+  - changeSet:
+      id: 002-add-user-name-column
+      author: Diana
+      changes:
+        - addColumn:
+            tableName: wallets
+            columns:
+              - column:
+                  name: userName
+                  type: varchar(128)
